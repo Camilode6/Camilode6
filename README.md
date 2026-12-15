@@ -17,7 +17,7 @@ Transformo datos operacionales y financieros en modelos analíticos escalables, 
 
 1. **[pipeline-informe-ventas](https://github.com/Camilode6/commercial-sales-bi-pipeline)**
    * Pipeline end-to-end de analítica comercial y pronóstico de demanda (2024–2026). Incluye generación de datos sintéticos, tratamiento de notas crédito (`NC`) con desfase temporal, modelado en esquema estrella y pronóstico por SKU.
-3. **[logistics-otif-inventory-analytics](https://github.com/Camilode6/logistics-otif-inventory-analytics)**
+3. **[logistica-otif-InFull-FillRate](https://github.com/Camilode6/logistics-otif-inventory-analytics)**
    * Modelado de nivel de servicio logístico (Fill Rate, In Full, On Time, OTIF), clasificación ABC de inventarios y análisis de agotados.
 4. **[gcp-elt-data-warehouse](https://github.com/Camilode6/gcp-elt-data-warehouse)**
    * Arquitectura ELT en Google Cloud Platform con carga incremental basada en hashes desde ERP hacia Cloud SQL y BigQuery (capas Bronze, Silver y Gold).
