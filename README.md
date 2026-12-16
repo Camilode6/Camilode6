@@ -21,5 +21,5 @@ Transformo datos operacionales y financieros en modelos analíticos escalables, 
    - Modelado de nivel de servicio logístico (`Fill Rate`, `In Full`, `On Time`, `OTIF`), clasificación `ABC` de inventarios y análisis de agotados.
 <!--3. **[segmentacion-riesgo-salud](https://github.com/Camilode6/healthcare-risk-segmentation)** 
    - Limpieza de datos, segmentación de pacientes y modelado predictivo de riesgo clínico y consumo en el sector salud.-->
-3. **[benchmarking-sectorial-rpa](https://github.com/Camilode6/sector-benchmarking-rpa)**
+3. **[benchmarking-sectorial-rpa](https://github.com/Camilode6/benchmarking-sectorial-rpa)**
    - Extracción automatizada de estados financieros sectoriales (`CIIU`) mediante raspado web y análisis estadístico comparativo por percentiles (`P25`, `P50`, `P75`).
